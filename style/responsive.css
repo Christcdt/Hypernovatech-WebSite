@@ -1,0 +1,130 @@
+/* 
+	Partie que nous verrons plus tard avec le
+	responsive design
+*/
+
+@media (min-width: 900px) {
+	#page {
+		max-width: 900px;
+		margin-top: 50px;
+	}
+
+
+	h1 {
+		position: relative;
+		top: 50px;
+		left: 80px;
+	}
+
+	header {
+		height: 249px;
+		background-image: url('fond.png');
+		background-size: stretch;
+		border-top-right-radius: 8px;
+		border-top-left-radius: 8px;
+	}
+	
+	nav > ul ul {
+		border-bottom-right-radius: 8px;
+		border-bottom-left-radius: 8px;
+		padding: 30px 40px;
+	}
+
+}
+
+@media (max-width: 899px) {
+	#page {
+		width: 100%;
+		padding: 5px;
+	}
+
+	header {
+		height: 126px;
+		background-image: url('fondMedium.png');
+		background-position: absolute;
+		background-position: right;
+	}
+
+	h1 {
+		position: relative;
+		left: 60px;
+		top: 30px;
+	}
+
+	nav > ul ul {
+		padding: 30px 40px;
+	}
+	.un{
+		margin-left: 0%;
+	}
+}
+
+/*@media only print {
+	header {
+		background-image: none;
+	}
+}
+*/
+@media (max-width: 600px) {
+	
+	body {
+		color: rgb(30,30,30);
+	}
+
+	#page {
+		width: 100%;
+	}
+
+	#contenu {
+		padding: 0 5px 10px 5px;
+	}
+
+	header {
+		height: 74px;
+		background-image: url('fondPetit.png');
+	}
+
+
+	h1 {
+		position: relative;
+		left: 0;
+		top: 20px;
+		text-align: center;
+		font-weight: bold;
+		font-size: 150%;
+		color: rgb(105,80,26);
+	}
+
+	h2 {
+		text-align: center;
+	}
+
+	nav > ul {
+		flex-direction: column;
+	}
+
+	nav > ul > li {
+		background-color: rgb(215,186,134);
+		border-bottom: 1px solid rgb(191,165,119);
+		border-top: 1px solid rgb(247,214,154);
+	}
+
+	nav > ul > li:first-of-type {
+		border-top: none;
+	}
+
+	nav > ul > li:last-of-type {
+		border-bottom: none;
+	}
+
+	nav > ul > li:hover > ul {
+		flex-direction: column;
+		position: initial;
+	}
+
+	nav > ul > li > ul > li {
+		height: 30px;
+	}
+
+}
+

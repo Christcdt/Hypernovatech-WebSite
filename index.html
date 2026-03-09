@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="/style/main_responsive.css">
+    <link rel="shortcut icon" href="/image/logo.PNG" type="image/x-icon">
+    <script src="scripts/animation.js"></script>
+    <script src="scripts/panier.js"></script>
+    <title>Hypernovatech</title>
+</head>
+<body>
+    <nav class="headnav2">  
+        <a href="index.html" class="container_logo">
+            <img src="image/logo.PNG" alt="Logo" id="logo">
+        </a>
+        <div class="sto">
+            <ul>
+                <li class="acheter">
+                    <a href="produit.html"><button id="news">Prochainement</button></a>
+                </li>
+                <li class="elem">
+                    <a href="#">Nouveautés</a>
+                </li>
+                <li class="elem">
+                    <a href="#">Cartes Graphique</a>
+                </li>
+                <li id="myLink">
+                    <a href="#">Panier 🛒</a>
+                    <a href="#" id="number_color">0</a>
+                </li> 
+            </ul>
+        </div>        
+    </nav>
+    <!--TO DO : Deplacer carrousel vers le bas-->
+    <div class="slider-container">
+        <div class="menu">
+            <label for="slide-dot-1"></label>
+            <label for="slide-dot-2"></label>
+            <label for="slide-dot-3"></label>
+        </div>
+
+        <input class="slide-input" id="slide-dot-1" type="radio" name="slides" checked>
+        <img class="slide-img" src="image/slide1.jpg">
+
+        <input class="slide-input" id="slide-dot-2" type="radio" name="slides">
+        <img class="slide-img" src="image/slide2.jpg">
+
+        <input class="slide-input" id="slide-dot-3" type="radio" name="slides">
+        <img class="slide-img" src="image/slide3.jpg">
+
+    </div>
+    <div class="card">
+        <div class="container">
+            <p class="un">
+                RTX 4090
+            </p>
+            <p class="price">1859€</p>
+            <a href="#">
+                <button class="btn" id="myButton">Acheter </button>
+            </a>
+        </div>
+            <div class="container">
+                <p class="deux">
+                    La carte graphique NVIDIA® GeForce RTX™ 4090 
+                    est équipée du GPU GeForce ultime. Elle fournit
+                    une avancée historique en matière de performances,
+                    d’efficacité énergétique et de graphismes optimisés
+                    par l’IA. Profitez de performances de jeu ultra-élevées,
+                    explorez des mondes virtuels incroyablement détaillés,
+                    renforcez votre productivité et expérimentez de nouvelles
+                    méthodes de création. Accélérée par l’architecture NVIDIA
+                    Ada Lovelace, cette carte graphique ultra-performante est 
+                    équipée de 24 Go de mémoire G6X pour offrir l’expérience
+                    ultime aux joueurs et aux créateurs.
+                </p>
+            </div>
+            <img src="image/geforce-4090.jpg" id="myImage1">      
+    </div>
+    <div class="container_video">
+        <video width="1000" height="500" autoplay muted  controls loop class="progress">
+            <source src="video/GeForce RTX 4090 - Official Trailer.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="card-two">
+        <img src="image/geforce-4080.jpg" id="myImage2">  
+        <div class="container-two">
+            <p class="deux-two">
+                La carte graphique NVIDIA® GeForce
+                 RTX™ 4080 offre des fonctionnalités 
+                 incomparables ainsi que des performances
+                  foudroyantes aux joueurs et aux créateurs 
+                  les plus exigeants. Donnez vie à tous 
+                  vos jeux et projets créatifs grâce au 
+                  ray tracing et à des graphismes de toute 
+                  beauté optimisés par l’IA. Basée sur 
+                  l’architecture NVIDIA Ada Lovelace à haut 
+                  degré d’efficacité, cette carte graphique à 
+                  la pointe de la technologie embarque 16 Go
+                   de mémoire G6X ultra-rapide.
+            </p>
+        </div>
+        <div class="container-two">
+            <p class="un-two">
+                RTX 4080
+            </p>
+            <p class="price-two">1369€</p>
+            <a href="#">
+                <button class="btn-two" id="myButton">Acheter </button>
+            </a>
+        </div> 
+               
+    </div>
+    <footer class="footter">
+        <div>
+            <table>
+                <tr>
+                  <th class="elmfooterun">Nous contacter</th><!--Colone 1-->
+                  <th class="elmfooter">Informations</th><!--Colone 2-->
+                  <th class="elmfooter">Réseaux Sociaux</th><!--Colone 3-->
+                </tr>
+                <tr>
+                  <td class="elmfooter">----------------</td><!--Ligne 1, Colonne 1-->
+                  <td class="elmfooter">----------------</td><!--Ligne 1, Colonne 2-->
+                  <td class="elmfooter"><a href="#"><img src="image/instagram-150x150-50x50.png" alt="" id="insta"> Instagram</a></td><!--Ligne 1, Colonne 3-->
+                </tr>
+                <tr>
+                  <td class="elmfooter">----------------</td><!--Ligne 2, Colonne 1-->
+                  <td class="elmfooter">----------------</td><!--Ligne 2, Colonne 2-->
+                  <td class="elmfooter"><a href="https://github.com/Christcdt/Hypernovatech"><img src="image/github-50x50.png" alt="" id="github"> GitHub</a></td><!--Ligne 2, Colonne 3-->
+                </tr>
+              </table>
+        </div>
+    </footer>
+</body>
+</html>
