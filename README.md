@@ -5,7 +5,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Responsive](https://img.shields.io/badge/Responsive-Yes-brightgreen)
 
-## 📌 Description
+## Description
 
 Site vitrine moderne présentant une gamme de cartes graphiques NVIDIA. Ce site a été conçu pour mettre en valeur les différents modèles de GPU avec leurs caractéristiques techniques, prix et disponibilité.
 
@@ -19,11 +19,11 @@ Site vitrine moderne présentant une gamme de cartes graphiques NVIDIA. Ce site 
   <img src="image/site.png" alt="Page d'accueil" width="700">
 </p>
 
-*(Ajoute ici une capture d'écran de ton site !)*
+
 
 ---
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
 - ✅ **Page d'accueil** avec présentation des derniers modèles
 - ✅ **Catalogue produits** avec grille de cartes graphiques
@@ -35,7 +35,7 @@ Site vitrine moderne présentant une gamme de cartes graphiques NVIDIA. Ce site 
 
 ---
 
-## 🛠️ Technologies utilisées
+## Technologies utilisées
 
 | Technologie | Utilisation |
 |------------|-------------|
@@ -47,4 +47,4 @@ Site vitrine moderne présentant une gamme de cartes graphiques NVIDIA. Ce site 
 
 ---
 
-## 📁 Structure du projet
+
